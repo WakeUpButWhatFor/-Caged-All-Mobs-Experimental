@@ -1,0 +1,8 @@
+{
+  "scripts": [
+    {
+      "type": "server_scripts",
+      "namespace": "caged_all_mobs_exp"
+    }
+  ]
+}

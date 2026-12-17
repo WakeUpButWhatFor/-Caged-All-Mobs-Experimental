@@ -1,0 +1,41 @@
+modLoader="lowcodefml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="caged_all_mobs_exp"
+version="1.0.0"
+displayName="Caged All Mobs Experimental"
+authors="WakeUpButWhatFor"
+description='''
+Universal KubeJS compatibility addon for Caged Mobs (1.20.1).
+Adds 38+ hand-tuned mods, bosses, themed vanilla environments, and an automatic loot-table parser for all other mods.
+'''
+
+[[dependencies.caged_all_mobs_exp]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.caged_all_mobs_exp]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.caged_all_mobs_exp]]
+    modId="kubejs"
+    mandatory=true
+    versionRange="[2001.6,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.caged_all_mobs_exp]]
+    modId="cagedmobs"
+    mandatory=true
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
